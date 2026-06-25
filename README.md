@@ -1,12 +1,24 @@
+<div align="center">
+
 # Hi 👋, I'm Vijay
 
-<p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1200&color=3B82F6&width=500&lines=Building+AI+Systems;Machine+Learning+%7C+RAG+%7C+RL;Generative+AI;Always+Learning." />
+### Building AI Systems • Machine Learning • RAG • Reinforcement Learning • Generative AI
+
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1200&center=true&vCenter=true&width=600&lines=Building+AI+Systems;Machine+Learning+%7C+RAG+%7C+Reinforcement+Learning;Exploring+Generative+AI;Always+Learning." />
 </p>
 
-I'm an Integrated M.Tech Computer Science (Data Science) student at VIT Vellore, passionate about building intelligent systems and exploring modern AI technologies.
+</div>
 
-### Interests
+---
+
+## About Me
+
+I'm an **Integrated M.Tech Computer Science (Data Science)** student at **Vellore Institute of Technology (VIT), Vellore**, passionate about building intelligent systems through software engineering, machine learning, and modern AI technologies.
+
+---
+
+## Interests
 
 * Artificial Intelligence
 * Machine Learning
@@ -15,13 +27,28 @@ I'm an Integrated M.Tech Computer Science (Data Science) student at VIT Vellore,
 * Retrieval-Augmented Generation (RAG)
 * Generative AI
 
-### Currently
+---
 
-* Building AI and ML projects
-* Exploring AI systems and research
-* Learning advanced deep learning and reinforcement learning
+## Currently
 
-### Tech
+* Building AI and Machine Learning projects
+* Exploring AI systems, LLMs, and modern AI architectures
+* Learning advanced Deep Learning and Reinforcement Learning
 
-`Python` • `PyTorch` • `Scikit-Learn` • `Transformers` • `LangChain` • `Stable-Baselines3` • `Git`
+---
 
+## Tech
+
+**Languages**
+
+`Python` • `C++` • `Java` • `SQL`
+
+**AI & Machine Learning**
+
+`PyTorch` • `Scikit-Learn` • `Transformers` • `LangChain` • `Stable-Baselines3` • `Gymnasium`
+
+**Tools**
+
+`Git` • `GitHub` • `VS Code`
+
+---
